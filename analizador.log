@@ -1,0 +1,545 @@
+2026-02-17 20:11:13,171 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:13,373 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:13,475 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:17,034 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:22,290 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:22,383 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:26,208 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:31,433 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:31,539 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:35,692 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:40,927 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:41,027 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:45,428 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:51,015 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:51,189 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:11:54,794 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:00,089 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:00,254 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:04,098 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:09,375 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:09,561 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:13,339 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:18,583 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:18,723 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:22,683 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:27,922 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:28,025 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:31,868 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:37,060 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:37,204 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:41,042 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:12:46,290 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:08,428 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:08,573 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:12,191 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:22,418 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:26,106 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:36,348 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:40,448 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:50,652 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:15:54,207 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:04,707 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:08,273 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:14,116 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:14,367 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:17,960 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:28,188 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:32,078 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:42,343 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:46,292 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:16:56,547 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:00,435 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:10,820 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:14,620 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:25,007 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:28,926 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:39,215 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:42,978 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:53,357 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:17:56,782 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:18:07,041 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:18:10,666 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:18:20,927 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:18:24,332 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:18:34,829 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:25:27,570 - INFO - Cargados 10 tickers
+2026-02-17 20:25:27,572 - INFO - Ejecutando primer ciclo...
+2026-02-17 20:25:27,773 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:25:27,773 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:25:27,774 - INFO - [1/10] Analizando AAPL
+2026-02-17 20:25:27,775 - INFO - Analizando AAPL...
+2026-02-17 20:25:28,020 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:25:28,024 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:25:28,024 - INFO - Ejecutando Monte Carlo para AAPL...
+2026-02-17 20:26:07,455 - INFO - Monte Carlo para AAPL completado
+2026-02-17 20:26:07,642 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:26:07,645 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:26:07,645 - INFO - Ejecutando analisis tecnico para AAPL...
+2026-02-17 20:26:30,282 - INFO - Analisis tecnico para AAPL completado
+2026-02-17 20:26:30,504 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:26:30,508 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:26:30,508 - INFO - Total graficos a enviar para AAPL: 0
+2026-02-17 20:26:30,587 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:26:30,589 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:26:40,591 - INFO - [2/10] Analizando MSFT
+2026-02-17 20:26:40,592 - INFO - Analizando MSFT...
+2026-02-17 20:26:40,825 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:26:40,828 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:26:40,828 - INFO - Ejecutando Monte Carlo para MSFT...
+2026-02-17 20:27:10,506 - INFO - Monte Carlo para MSFT completado
+2026-02-17 20:27:10,749 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:27:10,752 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:27:10,755 - INFO - Ejecutando analisis tecnico para MSFT...
+2026-02-17 20:27:28,628 - INFO - Analisis tecnico para MSFT completado
+2026-02-17 20:27:28,921 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:27:28,922 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:27:28,922 - INFO - Total graficos a enviar para MSFT: 0
+2026-02-17 20:27:29,021 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:27:29,024 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:27:39,034 - INFO - [3/10] Analizando GOOGL
+2026-02-17 20:27:39,034 - INFO - Analizando GOOGL...
+2026-02-17 20:27:39,250 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:27:39,251 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:27:39,253 - INFO - Ejecutando Monte Carlo para GOOGL...
+2026-02-17 20:28:52,787 - INFO - Monte Carlo para GOOGL completado
+2026-02-17 20:28:53,019 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:28:53,021 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:28:53,022 - INFO - Ejecutando analisis tecnico para GOOGL...
+2026-02-17 20:28:55,514 - ERROR - Error en analisis tecnico para GOOGL: 
+2026-02-17 20:37:41,158 - DEBUG - Set Bot API URL: https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo
+2026-02-17 20:37:41,158 - DEBUG - Set Bot API File URL: https://api.telegram.org/file/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo
+2026-02-17 20:37:41,314 - INFO - Cargados 10 tickers
+2026-02-17 20:37:41,315 - INFO - Ejecutando primer ciclo...
+2026-02-17 20:37:41,315 - DEBUG - Using proactor: IocpProactor
+2026-02-17 20:37:41,318 - DEBUG - Calling Bot API endpoint `sendMessage` with parameters `{'chat_id': '6973082479', 'text': 'INICIANDO CICLO\nHora: 2026-02-17 20:37:41\nTickers: 10'}`
+2026-02-17 20:37:41,326 - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2026-02-17 20:37:41,389 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8DA18D0>
+2026-02-17 20:37:41,389 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000130F8D2D5C0> server_hostname='api.telegram.org' timeout=5.0
+2026-02-17 20:37:41,433 - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8DA0760>
+2026-02-17 20:37:41,433 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:37:41,434 - DEBUG - send_request_headers.complete
+2026-02-17 20:37:41,434 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:37:41,435 - DEBUG - send_request_body.complete
+2026-02-17 20:37:41,435 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:37:41,565 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:37:37 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'325'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:37:41,569 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:37:41,571 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:37:41,572 - DEBUG - receive_response_body.complete
+2026-02-17 20:37:41,573 - DEBUG - response_closed.started
+2026-02-17 20:37:41,574 - DEBUG - response_closed.complete
+2026-02-17 20:37:41,576 - DEBUG - Call to Bot API endpoint `sendMessage` finished with return value `{'message_id': 5297, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357057, 'text': 'INICIANDO CICLO\nHora: 2026-02-17 20:37:41\nTickers: 10'}`
+2026-02-17 20:37:41,578 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:37:41,580 - INFO - [1/10] Analizando AAPL
+2026-02-17 20:37:41,581 - INFO - Analizando AAPL...
+2026-02-17 20:37:41,582 - DEBUG - Calling Bot API endpoint `sendMessage` with parameters `{'chat_id': '6973082479', 'text': 'ANALIZANDO AAPL\nHora: 2026-02-17 20:37:41'}`
+2026-02-17 20:37:41,585 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:37:41,587 - DEBUG - send_request_headers.complete
+2026-02-17 20:37:41,588 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:37:41,590 - DEBUG - send_request_body.complete
+2026-02-17 20:37:41,592 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:37:41,746 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:37:37 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'312'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:37:41,748 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:37:41,749 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:37:41,751 - DEBUG - receive_response_body.complete
+2026-02-17 20:37:41,751 - DEBUG - response_closed.started
+2026-02-17 20:37:41,752 - DEBUG - response_closed.complete
+2026-02-17 20:37:41,754 - DEBUG - Call to Bot API endpoint `sendMessage` finished with return value `{'message_id': 5298, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357057, 'text': 'ANALIZANDO AAPL\nHora: 2026-02-17 20:37:41'}`
+2026-02-17 20:37:41,756 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:37:41,758 - INFO - Ejecutando Monte Carlo para AAPL...
+2026-02-17 20:38:38,190 - DEBUG - Salida Monte Carlo:
+======================================================================
+📈 SIMULADOR DE PRECIOS DE ACCIONES CON ANÁLISIS DE RACHAS
+======================================================================
+
+🔍 Introduce el ticker de la acción (ej: AAPL, GOOGL, MSFT): 📅 ¿Cuántos años de datos históricos quieres analizar? (recomendado: 5): 🔮 ¿Cuántos años quieres predecir? (ej: 1, 2, 5): 🎲 ¿Cuántas simulaciones quieres realizar? (recomendado: 1000): 📊 ¿De cuántos días quieres analizar las rachas? (ej: 5,
+2026-02-17 20:38:38,191 - INFO - Monte Carlo para AAPL completado
+2026-02-17 20:38:38,193 - INFO - Patron '*AAPL*.png': encontrados 4 archivos
+2026-02-17 20:38:38,193 - INFO - Patron 'mc_*.png': encontrados 4 archivos
+2026-02-17 20:38:38,194 - INFO - GRAFICOS ENCONTRADOS Monte Carlo: 8
+2026-02-17 20:38:38,194 - INFO -    - mc_prob_cond_AAPL_20260217_203745.png (120206 bytes)
+2026-02-17 20:38:38,195 - INFO -    - mc_proyeccion_AAPL_20260217_203831.png (195933 bytes)
+2026-02-17 20:38:38,196 - INFO -    - mc_rachas_AAPL_20260217_203757.png (298637 bytes)
+2026-02-17 20:38:38,196 - INFO -    - mc_simulaciones_AAPL_20260217_203819.png (2028971 bytes)
+2026-02-17 20:38:38,197 - INFO -    - mc_prob_cond_AAPL_20260217_203745.png (120206 bytes)
+2026-02-17 20:38:38,197 - INFO -    - mc_proyeccion_AAPL_20260217_203831.png (195933 bytes)
+2026-02-17 20:38:38,198 - INFO -    - mc_rachas_AAPL_20260217_203757.png (298637 bytes)
+2026-02-17 20:38:38,198 - INFO -    - mc_simulaciones_AAPL_20260217_203819.png (2028971 bytes)
+2026-02-17 20:38:38,199 - DEBUG - Calling Bot API endpoint `sendMessage` with parameters `{'chat_id': '6973082479', 'text': 'Monte Carlo AAPL\n   Probabilidad de subida: 52.91%\n   Probabilidad de bajada: 46.85%\n   Probabilidad de sin cambio: 0.24%\n   Precio actual: $265.73\n   Precio actual: $265.73\n   Precio medio esperado: $322.19\n   Probabilidad de ganancia: 72.1%\n   Probabilidad de pérdida: 27.9%'}`
+2026-02-17 20:38:38,200 - DEBUG - close.started
+2026-02-17 20:38:38,201 - DEBUG - close.complete
+2026-02-17 20:38:38,201 - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2026-02-17 20:38:38,248 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8DE33D0>
+2026-02-17 20:38:38,249 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000130F8D2D5C0> server_hostname='api.telegram.org' timeout=5.0
+2026-02-17 20:38:38,299 - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8DE3E20>
+2026-02-17 20:38:38,300 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:38,301 - DEBUG - send_request_headers.complete
+2026-02-17 20:38:38,303 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:38:38,304 - DEBUG - send_request_body.complete
+2026-02-17 20:38:38,304 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:38,391 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:38:34 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'559'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:38:38,393 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:38:38,393 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:38:38,395 - DEBUG - receive_response_body.complete
+2026-02-17 20:38:38,395 - DEBUG - response_closed.started
+2026-02-17 20:38:38,396 - DEBUG - response_closed.complete
+2026-02-17 20:38:38,397 - DEBUG - Call to Bot API endpoint `sendMessage` finished with return value `{'message_id': 5299, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357114, 'text': 'Monte Carlo AAPL\n   Probabilidad de subida: 52.91%\n   Probabilidad de bajada: 46.85%\n   Probabilidad de sin cambio: 0.24%\n   Precio actual: $265.73\n   Precio actual: $265.73\n   Precio medio esperado: $322.19\n   Probabilidad de ganancia: 72.1%\n   Probabilidad de pérdida: 27.9%'}`
+2026-02-17 20:38:38,398 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:38:38,399 - INFO - Ejecutando analisis tecnico para AAPL...
+2026-02-17 20:38:45,317 - DEBUG - Salida Análisis Técnico:
+================================================================================
+🎯 ANALIZADOR DE DECISIONES DE INVERSIÓN - ¿COMPRAR O VENDER?
+================================================================================
+
+🔍 Introduce el ticker de la acción (ej: AAPL, GOOGL, MSFT): 
+======================================================================
+🔍 ANÁLISIS DE INVERSIÓN PARA AAPL
+======================================================================
+
+📊 Descargando datos de AAPL...
+✅ Datos
+2026-02-17 20:38:45,317 - INFO - Analisis tecnico para AAPL completado
+2026-02-17 20:38:45,318 - INFO - Patron 'tecnico_AAPL_*.png': encontrados 1 archivos
+2026-02-17 20:38:45,319 - INFO - Patron '*AAPL*.png': encontrados 5 archivos
+2026-02-17 20:38:45,319 - INFO - Patron 'tecnico_*.png': encontrados 1 archivos
+2026-02-17 20:38:45,320 - INFO - GRAFICOS ENCONTRADOS Técnico: 7
+2026-02-17 20:38:45,321 - INFO -    - tecnico_AAPL_20260217_203841.png (482541 bytes)
+2026-02-17 20:38:45,321 - INFO -    - mc_prob_cond_AAPL_20260217_203745.png (120206 bytes)
+2026-02-17 20:38:45,321 - INFO -    - mc_proyeccion_AAPL_20260217_203831.png (195933 bytes)
+2026-02-17 20:38:45,322 - INFO -    - mc_rachas_AAPL_20260217_203757.png (298637 bytes)
+2026-02-17 20:38:45,322 - INFO -    - mc_simulaciones_AAPL_20260217_203819.png (2028971 bytes)
+2026-02-17 20:38:45,323 - INFO -    - tecnico_AAPL_20260217_203841.png (482541 bytes)
+2026-02-17 20:38:45,323 - INFO -    - tecnico_AAPL_20260217_203841.png (482541 bytes)
+2026-02-17 20:38:45,323 - DEBUG - Calling Bot API endpoint `sendMessage` with parameters `{'chat_id': '6973082479', 'text': 'Analisis Tecnico AAPL\n🎯 ANALIZADOR DE DECISIONES DE INVERSIÓN - ¿COMPRAR O VENDER?\n🔍 ANÁLISIS DE INVERSIÓN PARA AAPL\n⚠️ No hay suficientes datos para MA200 (necesita 200 días)\n✅ MA20: $262.61 (+15)\n❌ MA50: $266.88 (-15)\n⚠️ MA200 no disponible\nRSI: 56.19\n➖ RSI neutral (0)\n❌ MACD bajista (-15)'}`
+2026-02-17 20:38:45,324 - DEBUG - close.started
+2026-02-17 20:38:45,325 - DEBUG - close.complete
+2026-02-17 20:38:45,325 - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2026-02-17 20:38:45,373 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8DA07C0>
+2026-02-17 20:38:45,374 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000130F8D2D5C0> server_hostname='api.telegram.org' timeout=5.0
+2026-02-17 20:38:45,417 - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8DA0850>
+2026-02-17 20:38:45,418 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:45,419 - DEBUG - send_request_headers.complete
+2026-02-17 20:38:45,419 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:38:45,421 - DEBUG - send_request_body.complete
+2026-02-17 20:38:45,422 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:45,549 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:38:41 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'658'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:38:45,551 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:38:45,552 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:38:45,553 - DEBUG - receive_response_body.complete
+2026-02-17 20:38:45,554 - DEBUG - response_closed.started
+2026-02-17 20:38:45,555 - DEBUG - response_closed.complete
+2026-02-17 20:38:45,556 - DEBUG - Call to Bot API endpoint `sendMessage` finished with return value `{'message_id': 5300, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357121, 'text': 'Analisis Tecnico AAPL\n🎯 ANALIZADOR DE DECISIONES DE INVERSIÓN - ¿COMPRAR O VENDER?\n🔍 ANÁLISIS DE INVERSIÓN PARA AAPL\n⚠️ No hay suficientes datos para MA200 (necesita 200 días)\n✅ MA20: $262.61 (+15)\n❌ MA50: $266.88 (-15)\n⚠️ MA200 no disponible\nRSI: 56.19\n➖ RSI neutral (0)\n❌ MACD bajista (-15)'}`
+2026-02-17 20:38:45,558 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:38:45,559 - INFO - Total graficos a enviar para AAPL: 15
+2026-02-17 20:38:45,561 - DEBUG - Calling Bot API endpoint `sendMessage` with parameters `{'chat_id': '6973082479', 'text': 'Enviando 15 graficos para AAPL...'}`
+2026-02-17 20:38:45,564 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:45,566 - DEBUG - send_request_headers.complete
+2026-02-17 20:38:45,567 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:38:45,568 - DEBUG - send_request_body.complete
+2026-02-17 20:38:45,570 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:45,711 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:38:41 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'303'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:38:45,713 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:38:45,715 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:38:45,715 - DEBUG - receive_response_body.complete
+2026-02-17 20:38:45,716 - DEBUG - response_closed.started
+2026-02-17 20:38:45,717 - DEBUG - response_closed.complete
+2026-02-17 20:38:45,719 - DEBUG - Call to Bot API endpoint `sendMessage` finished with return value `{'message_id': 5301, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357121, 'text': 'Enviando 15 graficos para AAPL...'}`
+2026-02-17 20:38:45,722 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:38:45,723 - INFO - Enviando grafico 1/15: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:38:45,725 - INFO - Enviando imagen: mc_prob_cond_AAPL_20260217_203745.png (120206 bytes)
+2026-02-17 20:38:45,871 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E4DFC0>, 'caption': 'AAPL - Monte Carlo (1/15)'}`
+2026-02-17 20:38:45,872 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:45,872 - DEBUG - send_request_headers.complete
+2026-02-17 20:38:45,872 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:38:46,116 - DEBUG - send_request_body.complete
+2026-02-17 20:38:46,118 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:46,756 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:38:42 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1192'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:38:46,756 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:38:46,757 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:38:46,758 - DEBUG - receive_response_body.complete
+2026-02-17 20:38:46,759 - DEBUG - response_closed.started
+2026-02-17 20:38:46,759 - DEBUG - response_closed.complete
+2026-02-17 20:38:46,761 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5302, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357122, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADcwADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB4', 'file_size': 997, 'width': 90, 'height': 44}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADbQADOgQ', 'file_unique_id': 'AQADuAxrG36JqVBy', 'file_size': 9690, 'width': 320, 'height': 158}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADeAADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB9', 'file_size': 35392, 'width': 800, 'height': 396}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADeQADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB-', 'file_size': 67236, 'width': 1280, 'height': 633}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADdwADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB8', 'file_size': 148284, 'width': 2560, 'height': 1266}], 'caption': 'AAPL - Monte Carlo (1/15)'}`
+2026-02-17 20:38:46,763 - INFO - Imagen enviada a Telegram: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:38:46,763 - INFO - Grafico 1 enviado: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:38:49,764 - INFO - Enviando grafico 2/15: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:38:49,765 - INFO - Enviando imagen: mc_proyeccion_AAPL_20260217_203831.png (195933 bytes)
+2026-02-17 20:38:49,787 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E1AE80>, 'caption': 'AAPL - Monte Carlo (2/15)'}`
+2026-02-17 20:38:49,788 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:49,789 - DEBUG - send_request_headers.complete
+2026-02-17 20:38:49,789 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:38:49,856 - DEBUG - send_request_body.complete
+2026-02-17 20:38:49,858 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:50,856 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:38:46 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1192'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:38:50,858 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:38:50,860 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:38:50,861 - DEBUG - receive_response_body.complete
+2026-02-17 20:38:50,862 - DEBUG - response_closed.started
+2026-02-17 20:38:50,863 - DEBUG - response_closed.complete
+2026-02-17 20:38:50,864 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5303, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357126, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADcwADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB4', 'file_size': 834, 'width': 90, 'height': 44}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADbQADOgQ', 'file_unique_id': 'AQADuQxrG36JqVBy', 'file_size': 8195, 'width': 320, 'height': 158}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADeAADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB9', 'file_size': 31919, 'width': 800, 'height': 396}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADeQADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB-', 'file_size': 60239, 'width': 1280, 'height': 633}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADdwADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB8', 'file_size': 144097, 'width': 2560, 'height': 1267}], 'caption': 'AAPL - Monte Carlo (2/15)'}`
+2026-02-17 20:38:50,866 - INFO - Imagen enviada a Telegram: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:38:50,868 - INFO - Grafico 2 enviado: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:38:53,875 - INFO - Enviando grafico 3/15: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:38:53,876 - INFO - Enviando imagen: mc_rachas_AAPL_20260217_203757.png (298637 bytes)
+2026-02-17 20:38:53,910 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E4F8C0>, 'caption': 'AAPL - Monte Carlo (3/15)'}`
+2026-02-17 20:38:53,912 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:53,913 - DEBUG - send_request_headers.complete
+2026-02-17 20:38:53,914 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:38:53,918 - DEBUG - send_request_body.complete
+2026-02-17 20:38:53,919 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:55,155 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:38:50 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1193'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:38:55,157 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:38:55,158 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:38:55,159 - DEBUG - receive_response_body.complete
+2026-02-17 20:38:55,159 - DEBUG - response_closed.started
+2026-02-17 20:38:55,160 - DEBUG - response_closed.complete
+2026-02-17 20:38:55,161 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5304, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357130, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADcwADOgQ', 'file_unique_id': 'AQADugxrG36JqVB4', 'file_size': 1025, 'width': 62, 'height': 90}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADbQADOgQ', 'file_unique_id': 'AQADugxrG36JqVBy', 'file_size': 9090, 'width': 222, 'height': 320}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADeAADOgQ', 'file_unique_id': 'AQADugxrG36JqVB9', 'file_size': 34758, 'width': 556, 'height': 800}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADeQADOgQ', 'file_unique_id': 'AQADugxrG36JqVB-', 'file_size': 65096, 'width': 889, 'height': 1280}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADdwADOgQ', 'file_unique_id': 'AQADugxrG36JqVB8', 'file_size': 165128, 'width': 1778, 'height': 2560}], 'caption': 'AAPL - Monte Carlo (3/15)'}`
+2026-02-17 20:38:55,165 - INFO - Imagen enviada a Telegram: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:38:55,166 - INFO - Grafico 3 enviado: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:38:58,180 - INFO - Enviando grafico 4/15: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:38:58,182 - INFO - Enviando imagen: mc_simulaciones_AAPL_20260217_203819.png (2028971 bytes)
+2026-02-17 20:38:58,217 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E7EE40>, 'caption': 'AAPL - Monte Carlo (4/15)'}`
+2026-02-17 20:38:58,219 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:38:58,221 - DEBUG - send_request_headers.complete
+2026-02-17 20:38:58,221 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:00,291 - DEBUG - send_request_body.complete
+2026-02-17 20:39:00,291 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:00,994 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:38:56 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1199'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:00,996 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:00,997 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:00,998 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:00,999 - DEBUG - response_closed.started
+2026-02-17 20:39:01,000 - DEBUG - response_closed.complete
+2026-02-17 20:39:01,001 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5305, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357136, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3MAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB4', 'file_size': 939, 'width': 90, 'height': 60}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA20AAzoE', 'file_unique_id': 'AQADuwxrG36JqVBy', 'file_size': 14288, 'width': 320, 'height': 212}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3gAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB9', 'file_size': 68468, 'width': 800, 'height': 531}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3kAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB-', 'file_size': 144123, 'width': 1280, 'height': 849}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3cAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB8', 'file_size': 396658, 'width': 2560, 'height': 1699}], 'caption': 'AAPL - Monte Carlo (4/15)'}`
+2026-02-17 20:39:01,004 - INFO - Imagen enviada a Telegram: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:01,005 - INFO - Grafico 4 enviado: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:04,021 - INFO - Enviando grafico 5/15: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:39:04,022 - INFO - Enviando imagen: mc_prob_cond_AAPL_20260217_203745.png (120206 bytes)
+2026-02-17 20:39:04,025 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E7EE40>, 'caption': 'AAPL - Monte Carlo (5/15)'}`
+2026-02-17 20:39:04,027 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:04,029 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:04,030 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:04,042 - DEBUG - send_request_body.complete
+2026-02-17 20:39:04,043 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:04,296 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:00 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1192'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:04,297 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:04,297 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:04,298 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:04,298 - DEBUG - response_closed.started
+2026-02-17 20:39:04,300 - DEBUG - response_closed.complete
+2026-02-17 20:39:04,300 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5306, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357140, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADcwADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB4', 'file_size': 997, 'width': 90, 'height': 44}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADbQADOgQ', 'file_unique_id': 'AQADuAxrG36JqVBy', 'file_size': 9690, 'width': 320, 'height': 158}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADeAADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB9', 'file_size': 35392, 'width': 800, 'height': 396}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADeQADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB-', 'file_size': 67236, 'width': 1280, 'height': 633}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADdwADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB8', 'file_size': 148284, 'width': 2560, 'height': 1266}], 'caption': 'AAPL - Monte Carlo (5/15)'}`
+2026-02-17 20:39:04,302 - INFO - Imagen enviada a Telegram: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:39:04,302 - INFO - Grafico 5 enviado: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:39:07,303 - INFO - Enviando grafico 6/15: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:39:07,305 - INFO - Enviando imagen: mc_proyeccion_AAPL_20260217_203831.png (195933 bytes)
+2026-02-17 20:39:07,307 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E7DB80>, 'caption': 'AAPL - Monte Carlo (6/15)'}`
+2026-02-17 20:39:07,309 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:07,311 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:07,312 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:07,318 - DEBUG - send_request_body.complete
+2026-02-17 20:39:07,319 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:07,680 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:03 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1192'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:07,683 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:07,683 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:07,684 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:07,685 - DEBUG - response_closed.started
+2026-02-17 20:39:07,686 - DEBUG - response_closed.complete
+2026-02-17 20:39:07,688 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5307, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357143, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADcwADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB4', 'file_size': 834, 'width': 90, 'height': 44}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADbQADOgQ', 'file_unique_id': 'AQADuQxrG36JqVBy', 'file_size': 8195, 'width': 320, 'height': 158}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADeAADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB9', 'file_size': 31919, 'width': 800, 'height': 396}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADeQADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB-', 'file_size': 60239, 'width': 1280, 'height': 633}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADdwADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB8', 'file_size': 144097, 'width': 2560, 'height': 1267}], 'caption': 'AAPL - Monte Carlo (6/15)'}`
+2026-02-17 20:39:07,690 - INFO - Imagen enviada a Telegram: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:39:07,691 - INFO - Grafico 6 enviado: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:39:10,696 - INFO - Enviando grafico 7/15: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:39:10,698 - INFO - Enviando imagen: mc_rachas_AAPL_20260217_203757.png (298637 bytes)
+2026-02-17 20:39:10,699 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E7F340>, 'caption': 'AAPL - Monte Carlo (7/15)'}`
+2026-02-17 20:39:10,700 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:10,702 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:10,702 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:10,708 - DEBUG - send_request_body.complete
+2026-02-17 20:39:10,709 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:11,439 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:07 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1193'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:11,441 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:11,442 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:11,443 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:11,445 - DEBUG - response_closed.started
+2026-02-17 20:39:11,445 - DEBUG - response_closed.complete
+2026-02-17 20:39:11,447 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5308, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357147, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADcwADOgQ', 'file_unique_id': 'AQADugxrG36JqVB4', 'file_size': 1025, 'width': 62, 'height': 90}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADbQADOgQ', 'file_unique_id': 'AQADugxrG36JqVBy', 'file_size': 9090, 'width': 222, 'height': 320}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADeAADOgQ', 'file_unique_id': 'AQADugxrG36JqVB9', 'file_size': 34758, 'width': 556, 'height': 800}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADeQADOgQ', 'file_unique_id': 'AQADugxrG36JqVB-', 'file_size': 65096, 'width': 889, 'height': 1280}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADdwADOgQ', 'file_unique_id': 'AQADugxrG36JqVB8', 'file_size': 165128, 'width': 1778, 'height': 2560}], 'caption': 'AAPL - Monte Carlo (7/15)'}`
+2026-02-17 20:39:11,449 - INFO - Imagen enviada a Telegram: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:39:11,451 - INFO - Grafico 7 enviado: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:39:14,452 - INFO - Enviando grafico 8/15: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:14,454 - INFO - Enviando imagen: mc_simulaciones_AAPL_20260217_203819.png (2028971 bytes)
+2026-02-17 20:39:14,457 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8D8B380>, 'caption': 'AAPL - Monte Carlo (8/15)'}`
+2026-02-17 20:39:14,459 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:14,462 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:14,463 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:14,503 - DEBUG - send_request_body.complete
+2026-02-17 20:39:14,504 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:17,449 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:13 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1199'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:17,452 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:17,452 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:17,453 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:17,454 - DEBUG - response_closed.started
+2026-02-17 20:39:17,456 - DEBUG - response_closed.complete
+2026-02-17 20:39:17,457 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5309, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357153, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3MAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB4', 'file_size': 939, 'width': 90, 'height': 60}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA20AAzoE', 'file_unique_id': 'AQADuwxrG36JqVBy', 'file_size': 14288, 'width': 320, 'height': 212}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3gAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB9', 'file_size': 68468, 'width': 800, 'height': 531}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3kAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB-', 'file_size': 144123, 'width': 1280, 'height': 849}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3cAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB8', 'file_size': 396658, 'width': 2560, 'height': 1699}], 'caption': 'AAPL - Monte Carlo (8/15)'}`
+2026-02-17 20:39:17,460 - INFO - Imagen enviada a Telegram: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:17,460 - INFO - Grafico 8 enviado: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:20,472 - INFO - Enviando grafico 9/15: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:20,474 - INFO - Enviando imagen: tecnico_AAPL_20260217_203841.png (482541 bytes)
+2026-02-17 20:39:20,509 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E4F8C0>, 'caption': 'AAPL - Tecnico (9/15)'}`
+2026-02-17 20:39:20,511 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:20,512 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:20,512 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:20,522 - DEBUG - send_request_body.complete
+2026-02-17 20:39:20,523 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:22,289 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:17 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1192'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:22,291 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:22,292 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:22,293 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:22,294 - DEBUG - response_closed.started
+2026-02-17 20:39:22,295 - DEBUG - response_closed.complete
+2026-02-17 20:39:22,298 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5310, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357157, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADcwADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB4', 'file_size': 1286, 'width': 90, 'height': 75}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADbQADOgQ', 'file_unique_id': 'AQADvAxrG36JqVBy', 'file_size': 22203, 'width': 320, 'height': 266}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADeAADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB9', 'file_size': 86653, 'width': 800, 'height': 665}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADeQADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB-', 'file_size': 166743, 'width': 1280, 'height': 1064}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADdwADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB8', 'file_size': 394693, 'width': 2560, 'height': 2128}], 'caption': 'AAPL - Tecnico (9/15)'}`
+2026-02-17 20:39:22,300 - INFO - Imagen enviada a Telegram: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:22,301 - INFO - Grafico 9 enviado: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:25,310 - INFO - Enviando grafico 10/15: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:39:25,312 - INFO - Enviando imagen: mc_prob_cond_AAPL_20260217_203745.png (120206 bytes)
+2026-02-17 20:39:25,314 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E4FD00>, 'caption': 'AAPL - Monte Carlo (10/15)'}`
+2026-02-17 20:39:25,317 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:25,318 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:25,319 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:25,331 - DEBUG - send_request_body.complete
+2026-02-17 20:39:25,332 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:25,651 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:21 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1193'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:25,653 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:25,654 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:25,655 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:25,656 - DEBUG - response_closed.started
+2026-02-17 20:39:25,657 - DEBUG - response_closed.complete
+2026-02-17 20:39:25,658 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5311, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357161, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADcwADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB4', 'file_size': 997, 'width': 90, 'height': 44}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADbQADOgQ', 'file_unique_id': 'AQADuAxrG36JqVBy', 'file_size': 9690, 'width': 320, 'height': 158}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADeAADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB9', 'file_size': 35392, 'width': 800, 'height': 396}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADeQADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB-', 'file_size': 67236, 'width': 1280, 'height': 633}, {'file_id': 'AgACAgQAAxkDAAIUtmmUw8GX2w1gZjIqIFeG8PqNWGO5AAK4DGsbfompUHpN0PkQgIJdAQADAgADdwADOgQ', 'file_unique_id': 'AQADuAxrG36JqVB8', 'file_size': 148284, 'width': 2560, 'height': 1266}], 'caption': 'AAPL - Monte Carlo (10/15)'}`
+2026-02-17 20:39:25,661 - INFO - Imagen enviada a Telegram: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:39:25,662 - INFO - Grafico 10 enviado: mc_prob_cond_AAPL_20260217_203745.png
+2026-02-17 20:39:28,666 - INFO - Enviando grafico 11/15: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:39:28,667 - INFO - Enviando imagen: mc_proyeccion_AAPL_20260217_203831.png (195933 bytes)
+2026-02-17 20:39:28,670 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E4D240>, 'caption': 'AAPL - Monte Carlo (11/15)'}`
+2026-02-17 20:39:28,673 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:28,674 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:28,675 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:28,686 - DEBUG - send_request_body.complete
+2026-02-17 20:39:28,687 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:28,994 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:24 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1193'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:28,996 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:28,996 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:28,998 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:29,000 - DEBUG - response_closed.started
+2026-02-17 20:39:29,001 - DEBUG - response_closed.complete
+2026-02-17 20:39:29,001 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5312, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357164, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADcwADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB4', 'file_size': 834, 'width': 90, 'height': 44}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADbQADOgQ', 'file_unique_id': 'AQADuQxrG36JqVBy', 'file_size': 8195, 'width': 320, 'height': 158}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADeAADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB9', 'file_size': 31919, 'width': 800, 'height': 396}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADeQADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB-', 'file_size': 60239, 'width': 1280, 'height': 633}, {'file_id': 'AgACAgQAAxkDAAIUt2mUw8Zo8ms3dIr6hCwb_tLaeoIGAAK5DGsbfompUFeKVMqgt4U9AQADAgADdwADOgQ', 'file_unique_id': 'AQADuQxrG36JqVB8', 'file_size': 144097, 'width': 2560, 'height': 1267}], 'caption': 'AAPL - Monte Carlo (11/15)'}`
+2026-02-17 20:39:29,004 - INFO - Imagen enviada a Telegram: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:39:29,005 - INFO - Grafico 11 enviado: mc_proyeccion_AAPL_20260217_203831.png
+2026-02-17 20:39:32,015 - INFO - Enviando grafico 12/15: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:39:32,016 - INFO - Enviando imagen: mc_rachas_AAPL_20260217_203757.png (298637 bytes)
+2026-02-17 20:39:32,019 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E83480>, 'caption': 'AAPL - Monte Carlo (12/15)'}`
+2026-02-17 20:39:32,022 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:32,023 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:32,024 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:32,031 - DEBUG - send_request_body.complete
+2026-02-17 20:39:32,031 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:32,291 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:28 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1194'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:32,292 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:32,294 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:32,295 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:32,296 - DEBUG - response_closed.started
+2026-02-17 20:39:32,297 - DEBUG - response_closed.complete
+2026-02-17 20:39:32,299 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5313, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357168, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADcwADOgQ', 'file_unique_id': 'AQADugxrG36JqVB4', 'file_size': 1025, 'width': 62, 'height': 90}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADbQADOgQ', 'file_unique_id': 'AQADugxrG36JqVBy', 'file_size': 9090, 'width': 222, 'height': 320}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADeAADOgQ', 'file_unique_id': 'AQADugxrG36JqVB9', 'file_size': 34758, 'width': 556, 'height': 800}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADeQADOgQ', 'file_unique_id': 'AQADugxrG36JqVB-', 'file_size': 65096, 'width': 889, 'height': 1280}, {'file_id': 'AgACAgQAAxkDAAIUuGmUw8rl6iBl5PBQyuHBwluxPJ0DAAK6DGsbfompUKT65Gdstjp5AQADAgADdwADOgQ', 'file_unique_id': 'AQADugxrG36JqVB8', 'file_size': 165128, 'width': 1778, 'height': 2560}], 'caption': 'AAPL - Monte Carlo (12/15)'}`
+2026-02-17 20:39:32,301 - INFO - Imagen enviada a Telegram: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:39:32,301 - INFO - Grafico 12 enviado: mc_rachas_AAPL_20260217_203757.png
+2026-02-17 20:39:35,303 - INFO - Enviando grafico 13/15: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:35,305 - INFO - Enviando imagen: mc_simulaciones_AAPL_20260217_203819.png (2028971 bytes)
+2026-02-17 20:39:35,309 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E83480>, 'caption': 'AAPL - Monte Carlo (13/15)'}`
+2026-02-17 20:39:35,311 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:35,314 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:35,314 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:35,433 - DEBUG - send_request_body.complete
+2026-02-17 20:39:35,433 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:37,440 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:33 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1200'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:37,441 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:37,443 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:37,444 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:37,444 - DEBUG - response_closed.started
+2026-02-17 20:39:37,446 - DEBUG - response_closed.complete
+2026-02-17 20:39:37,448 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5314, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357173, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3MAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB4', 'file_size': 939, 'width': 90, 'height': 60}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA20AAzoE', 'file_unique_id': 'AQADuwxrG36JqVBy', 'file_size': 14288, 'width': 320, 'height': 212}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3gAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB9', 'file_size': 68468, 'width': 800, 'height': 531}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3kAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB-', 'file_size': 144123, 'width': 1280, 'height': 849}, {'file_id': 'AgACAgQAAxkDAAIUuWmUw9DMeXIUAjKfXwVZmisdIxkuAAK7DGsbfompUAeWeBat7AABpgEAAwIAA3cAAzoE', 'file_unique_id': 'AQADuwxrG36JqVB8', 'file_size': 396658, 'width': 2560, 'height': 1699}], 'caption': 'AAPL - Monte Carlo (13/15)'}`
+2026-02-17 20:39:37,450 - INFO - Imagen enviada a Telegram: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:37,451 - INFO - Grafico 13 enviado: mc_simulaciones_AAPL_20260217_203819.png
+2026-02-17 20:39:40,467 - INFO - Enviando grafico 14/15: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:40,468 - INFO - Enviando imagen: tecnico_AAPL_20260217_203841.png (482541 bytes)
+2026-02-17 20:39:40,470 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E837C0>, 'caption': 'AAPL - Tecnico (14/15)'}`
+2026-02-17 20:39:40,472 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:40,474 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:40,476 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:40,482 - DEBUG - send_request_body.complete
+2026-02-17 20:39:40,482 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:41,224 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:37 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1193'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:41,225 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:41,227 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:41,227 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:41,228 - DEBUG - response_closed.started
+2026-02-17 20:39:41,229 - DEBUG - response_closed.complete
+2026-02-17 20:39:41,231 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5315, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357177, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADcwADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB4', 'file_size': 1286, 'width': 90, 'height': 75}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADbQADOgQ', 'file_unique_id': 'AQADvAxrG36JqVBy', 'file_size': 22203, 'width': 320, 'height': 266}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADeAADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB9', 'file_size': 86653, 'width': 800, 'height': 665}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADeQADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB-', 'file_size': 166743, 'width': 1280, 'height': 1064}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADdwADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB8', 'file_size': 394693, 'width': 2560, 'height': 2128}], 'caption': 'AAPL - Tecnico (14/15)'}`
+2026-02-17 20:39:41,234 - INFO - Imagen enviada a Telegram: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:41,234 - INFO - Grafico 14 enviado: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:44,248 - INFO - Enviando grafico 15/15: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:44,250 - INFO - Enviando imagen: tecnico_AAPL_20260217_203841.png (482541 bytes)
+2026-02-17 20:39:44,252 - DEBUG - Calling Bot API endpoint `sendPhoto` with parameters `{'chat_id': '6973082479', 'photo': <telegram._files.inputfile.InputFile object at 0x00000130F8E835C0>, 'caption': 'AAPL - Tecnico (15/15)'}`
+2026-02-17 20:39:44,254 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:44,256 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:44,256 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:44,270 - DEBUG - send_request_body.complete
+2026-02-17 20:39:44,271 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:44,822 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:40 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1193'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:44,823 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendPhoto "HTTP/1.1 200 OK"
+2026-02-17 20:39:44,823 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:44,827 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:44,828 - DEBUG - response_closed.started
+2026-02-17 20:39:44,829 - DEBUG - response_closed.complete
+2026-02-17 20:39:44,831 - DEBUG - Call to Bot API endpoint `sendPhoto` finished with return value `{'message_id': 5316, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357180, 'photo': [{'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADcwADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB4', 'file_size': 1286, 'width': 90, 'height': 75}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADbQADOgQ', 'file_unique_id': 'AQADvAxrG36JqVBy', 'file_size': 22203, 'width': 320, 'height': 266}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADeAADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB9', 'file_size': 86653, 'width': 800, 'height': 665}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADeQADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB-', 'file_size': 166743, 'width': 1280, 'height': 1064}, {'file_id': 'AgACAgQAAxkDAAIUvmmUw-WafNXV-v7iAZKtMglRokbGAAK8DGsbfompUBlJrCKFZQcLAQADAgADdwADOgQ', 'file_unique_id': 'AQADvAxrG36JqVB8', 'file_size': 394693, 'width': 2560, 'height': 2128}], 'caption': 'AAPL - Tecnico (15/15)'}`
+2026-02-17 20:39:44,834 - INFO - Imagen enviada a Telegram: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:44,835 - INFO - Grafico 15 enviado: tecnico_AAPL_20260217_203841.png
+2026-02-17 20:39:47,838 - DEBUG - Calling Bot API endpoint `sendMessage` with parameters `{'chat_id': '6973082479', 'text': 'AAPL completado\nGraficos enviados: 15'}`
+2026-02-17 20:39:47,842 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:47,843 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:47,844 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:47,846 - DEBUG - send_request_body.complete
+2026-02-17 20:39:47,847 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:47,931 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:43 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'308'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:47,933 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:39:47,935 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:47,936 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:47,936 - DEBUG - response_closed.started
+2026-02-17 20:39:47,937 - DEBUG - response_closed.complete
+2026-02-17 20:39:47,938 - DEBUG - Call to Bot API endpoint `sendMessage` finished with return value `{'message_id': 5317, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357183, 'text': 'AAPL completado\nGraficos enviados: 15'}`
+2026-02-17 20:39:47,940 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:39:57,953 - INFO - [2/10] Analizando MSFT
+2026-02-17 20:39:57,954 - INFO - Analizando MSFT...
+2026-02-17 20:39:57,955 - DEBUG - Calling Bot API endpoint `sendMessage` with parameters `{'chat_id': '6973082479', 'text': 'ANALIZANDO MSFT\nHora: 2026-02-17 20:39:57'}`
+2026-02-17 20:39:57,957 - DEBUG - close.started
+2026-02-17 20:39:57,958 - DEBUG - close.complete
+2026-02-17 20:39:57,959 - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2026-02-17 20:39:58,011 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8E60B50>
+2026-02-17 20:39:58,012 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000130F8D2D5C0> server_hostname='api.telegram.org' timeout=5.0
+2026-02-17 20:39:58,092 - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x00000130F8E60220>
+2026-02-17 20:39:58,094 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:58,095 - DEBUG - send_request_headers.complete
+2026-02-17 20:39:58,096 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-02-17 20:39:58,097 - DEBUG - send_request_body.complete
+2026-02-17 20:39:58,098 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-02-17 20:39:58,173 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Tue, 17 Feb 2026 19:39:54 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'312'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2026-02-17 20:39:58,174 - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 20:39:58,177 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-02-17 20:39:58,177 - DEBUG - receive_response_body.complete
+2026-02-17 20:39:58,178 - DEBUG - response_closed.started
+2026-02-17 20:39:58,179 - DEBUG - response_closed.complete
+2026-02-17 20:39:58,182 - DEBUG - Call to Bot API endpoint `sendMessage` finished with return value `{'message_id': 5318, 'from': {'id': 8504003845, 'is_bot': True, 'first_name': 'trendyrelat_bot', 'username': 'trendyrelat_bot'}, 'chat': {'id': 6973082479, 'first_name': 'Asimir', 'last_name': '365', 'username': 'asimiro', 'type': 'private'}, 'date': 1771357194, 'text': 'ANALIZANDO MSFT\nHora: 2026-02-17 20:39:57'}`
+2026-02-17 20:39:58,182 - INFO - Mensaje enviado a Telegram
+2026-02-17 20:39:58,184 - INFO - Ejecutando Monte Carlo para MSFT...
+2026-02-17 20:42:32,371 - DEBUG - Salida Monte Carlo:
+======================================================================
+📈 SIMULADOR DE PRECIOS DE ACCIONES CON ANÁLISIS DE RACHAS
+======================================================================
+
+🔍 Introduce el ticker de la acción (ej: AAPL, GOOGL, MSFT): 📅 ¿Cuántos años de datos históricos quieres analizar? (recomendado: 5): 🔮 ¿Cuántos años quieres predecir? (ej: 1, 2, 5): 🎲 ¿Cuántas simulaciones quieres realizar? (recomendado: 1000): 📊 ¿De cuántos días quieres analizar las rachas? (ej: 5,

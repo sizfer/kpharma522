@@ -1,0 +1,139 @@
+2026-02-17 22:42:54,354 - __main__ - INFO - 📋 Cargados 20 tickers: AAPL, MSFT, GOOGL, AMZN, TSLA, META, NVDA, ITA, PPA, XAR...
+2026-02-17 22:42:54,354 - __main__ - INFO - 🚀 Simulador inicializado con 20 tickers
+2026-02-17 22:42:54,354 - __main__ - INFO - 💰 Capital inicial: $10,000.00
+2026-02-17 22:42:54,356 - __main__ - INFO - 
+======================================================================
+2026-02-17 22:42:54,356 - __main__ - INFO - 📅 CICLO DIARIO - 2026-02-17 22:42:54
+2026-02-17 22:42:54,356 - __main__ - INFO - ======================================================================
+2026-02-17 22:42:54,358 - __main__ - INFO - 
+📊 CALCULANDO PROBABILIDADES...
+2026-02-17 22:42:54,507 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,507 - yfinance - ERROR - ['AAPL']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,512 - __main__ - WARNING - ❌ AAPL: No hay datos
+2026-02-17 22:42:54,537 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,537 - yfinance - ERROR - ['MSFT']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,541 - __main__ - WARNING - ❌ MSFT: No hay datos
+2026-02-17 22:42:54,568 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,568 - yfinance - ERROR - ['GOOGL']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,571 - __main__ - WARNING - ❌ GOOGL: No hay datos
+2026-02-17 22:42:54,583 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,583 - yfinance - ERROR - ['AMZN']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,586 - __main__ - WARNING - ❌ AMZN: No hay datos
+2026-02-17 22:42:54,599 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,599 - yfinance - ERROR - ['TSLA']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,601 - __main__ - WARNING - ❌ TSLA: No hay datos
+2026-02-17 22:42:54,615 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,615 - yfinance - ERROR - ['META']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,619 - __main__ - WARNING - ❌ META: No hay datos
+2026-02-17 22:42:54,631 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,631 - yfinance - ERROR - ['NVDA']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,634 - __main__ - WARNING - ❌ NVDA: No hay datos
+2026-02-17 22:42:54,647 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,647 - yfinance - ERROR - ['ITA']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,650 - __main__ - WARNING - ❌ ITA: No hay datos
+2026-02-17 22:42:54,663 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,663 - yfinance - ERROR - ['PPA']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,667 - __main__ - WARNING - ❌ PPA: No hay datos
+2026-02-17 22:42:54,679 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,679 - yfinance - ERROR - ['XAR']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,683 - __main__ - WARNING - ❌ XAR: No hay datos
+2026-02-17 22:42:54,695 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,695 - yfinance - ERROR - ['DFNS']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,699 - __main__ - WARNING - ❌ DFNS: No hay datos
+2026-02-17 22:42:54,712 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,712 - yfinance - ERROR - ['GDX']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,715 - __main__ - WARNING - ❌ GDX: No hay datos
+2026-02-17 22:42:54,728 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,728 - yfinance - ERROR - ['SMH']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,732 - __main__ - WARNING - ❌ SMH: No hay datos
+2026-02-17 22:42:54,744 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,744 - yfinance - ERROR - ['MOO']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,746 - __main__ - WARNING - ❌ MOO: No hay datos
+2026-02-17 22:42:54,759 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,759 - yfinance - ERROR - ['OIH']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,763 - __main__ - WARNING - ❌ OIH: No hay datos
+2026-02-17 22:42:54,775 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,775 - yfinance - ERROR - ['SLX']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,779 - __main__ - WARNING - ❌ SLX: No hay datos
+2026-02-17 22:42:54,805 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,805 - yfinance - ERROR - ['VNM']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,809 - __main__ - WARNING - ❌ VNM: No hay datos
+2026-02-17 22:42:54,821 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,821 - yfinance - ERROR - ['SPY']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,824 - __main__ - WARNING - ❌ SPY: No hay datos
+2026-02-17 22:42:54,837 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,837 - yfinance - ERROR - ['QQQ']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,840 - __main__ - WARNING - ❌ QQQ: No hay datos
+2026-02-17 22:42:54,853 - yfinance - ERROR - 
+1 Failed download:
+2026-02-17 22:42:54,853 - yfinance - ERROR - ['VOO']: TypeError("'NoneType' object is not subscriptable")
+2026-02-17 22:42:54,856 - __main__ - WARNING - ❌ VOO: No hay datos
+2026-02-17 22:42:54,857 - __main__ - INFO - 
+📉 EJECUTANDO VENTAS...
+2026-02-17 22:42:54,857 - __main__ - INFO - 
+📈 EJECUTANDO COMPRAS...
+2026-02-17 22:42:54,866 - __main__ - ERROR - ❌ Error enviando a Telegram: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2026-02-17 22:42:54,867 - __main__ - INFO - ⏰ Programación: Ejecución cada 6 horas
+2026-02-17 22:48:28,050 - __main__ - INFO - 📋 Cargados 20 tickers: AAPL, MSFT, GOOGL, AMZN, TSLA, META, NVDA, ITA, PPA, XAR...
+2026-02-17 22:48:28,051 - __main__ - INFO - 🚀 Simulador inicializado con 20 tickers
+2026-02-17 22:48:28,051 - __main__ - INFO - 💰 Capital inicial: $10,000.00
+2026-02-17 22:48:28,052 - __main__ - INFO - 
+======================================================================
+2026-02-17 22:48:28,052 - __main__ - INFO - 📅 CICLO DIARIO - 2026-02-17 22:48:28
+2026-02-17 22:48:28,052 - __main__ - INFO - ======================================================================
+2026-02-17 22:48:28,053 - __main__ - INFO - 
+📊 CALCULANDO PROBABILIDADES...
+2026-02-17 22:48:28,641 - __main__ - INFO - 📊 AAPL - Prob: 51.0% (Hist: 52.9%, Reciente: 46.7%) | Precio: $263.88
+2026-02-17 22:48:28,875 - __main__ - INFO - 📊 MSFT - Prob: 48.3% (Hist: 51.8%, Reciente: 40.0%) | Precio: $396.86
+2026-02-17 22:48:29,095 - __main__ - INFO - 📊 GOOGL - Prob: 51.5% (Hist: 53.6%, Reciente: 46.7%) | Precio: $302.02
+2026-02-17 22:48:29,298 - __main__ - INFO - 📊 AMZN - Prob: 48.9% (Hist: 51.2%, Reciente: 43.3%) | Precio: $201.15
+2026-02-17 22:48:29,452 - __main__ - INFO - 📊 TSLA - Prob: 49.9% (Hist: 51.3%, Reciente: 46.7%) | Precio: $410.63
+2026-02-17 22:48:29,717 - __main__ - INFO - 📊 META - Prob: 47.9% (Hist: 51.2%, Reciente: 40.0%) | Precio: $639.29
+2026-02-17 22:48:29,982 - __main__ - INFO - 📊 NVDA - Prob: 51.5% (Hist: 53.6%, Reciente: 46.7%) | Precio: $184.97
+2026-02-17 22:48:30,232 - __main__ - INFO - 📊 ITA - Prob: 54.7% (Hist: 53.9%, Reciente: 56.7%) | Precio: $238.17
+2026-02-17 22:48:30,419 - __main__ - INFO - 📊 PPA - Prob: 54.2% (Hist: 53.2%, Reciente: 56.7%) | Precio: $177.37
+2026-02-17 22:48:30,589 - __main__ - INFO - 📊 XAR - Prob: 54.9% (Hist: 52.8%, Reciente: 60.0%) | Precio: $273.51
+2026-02-17 22:48:31,090 - __main__ - INFO - 📊 DFNS - Prob: 33.1% (Hist: 34.5%, Reciente: 30.0%) | Precio: $1.93
+2026-02-17 22:48:31,324 - __main__ - INFO - 📊 GDX - Prob: 57.9% (Hist: 51.3%, Reciente: 73.3%) | Precio: $100.25
+2026-02-17 22:48:31,556 - __main__ - INFO - 📊 SMH - Prob: 54.1% (Hist: 53.0%, Reciente: 56.7%) | Precio: $407.51
+2026-02-17 22:48:31,777 - __main__ - INFO - 📊 MOO - Prob: 58.4% (Hist: 52.0%, Reciente: 73.3%) | Precio: $85.34
+2026-02-17 22:48:32,026 - __main__ - INFO - 📊 OIH - Prob: 54.2% (Hist: 51.7%, Reciente: 60.0%) | Precio: $375.58
+2026-02-17 22:48:32,244 - __main__ - INFO - 📊 SLX - Prob: 55.4% (Hist: 52.0%, Reciente: 63.3%) | Precio: $97.96
+2026-02-17 22:48:32,445 - __main__ - INFO - 📊 VNM - Prob: 48.5% (Hist: 50.8%, Reciente: 43.3%) | Precio: $18.73
+2026-02-17 22:48:32,725 - __main__ - INFO - 📊 SPY - Prob: 53.1% (Hist: 54.4%, Reciente: 50.0%) | Precio: $682.85
+2026-02-17 22:48:32,944 - __main__ - INFO - 📊 QQQ - Prob: 55.4% (Hist: 54.8%, Reciente: 56.7%) | Precio: $601.30
+2026-02-17 22:48:33,244 - __main__ - INFO - 📊 VOO - Prob: 53.4% (Hist: 54.9%, Reciente: 50.0%) | Precio: $627.99
+2026-02-17 22:48:33,244 - __main__ - INFO - 
+📉 EJECUTANDO VENTAS...
+2026-02-17 22:48:33,244 - __main__ - INFO - 
+📈 EJECUTANDO COMPRAS...
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ ITA - COMPRA 2 acc @ $238.17 (Total invertido: $476.34)
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ PPA - COMPRA 2 acc @ $177.37 (Total invertido: $354.74)
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ XAR - COMPRA 1 acc @ $273.51 (Total invertido: $273.51)
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ GDX - COMPRA 4 acc @ $100.25 (Total invertido: $401.00)
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ SMH - COMPRA 1 acc @ $407.51 (Total invertido: $407.51)
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ MOO - COMPRA 4 acc @ $85.34 (Total invertido: $341.36)
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ OIH - COMPRA 1 acc @ $375.58 (Total invertido: $375.58)
+2026-02-17 22:48:33,245 - __main__ - INFO - ✅ SLX - COMPRA 3 acc @ $97.96 (Total invertido: $293.88)
+2026-02-17 22:48:33,488 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8504003845:AAHFejAHSJXGM1B_ViJb1e0SFmXjcxYQwCo/sendMessage "HTTP/1.1 200 OK"
+2026-02-17 22:48:33,491 - __main__ - INFO - ✅ Resumen enviado a Telegram
+2026-02-17 22:48:33,496 - __main__ - INFO - ⏰ Programación: Ejecución cada 6 horas
